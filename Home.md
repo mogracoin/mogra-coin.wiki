@@ -1,4 +1,6 @@
 ## Welcome to the mogra-coin wiki! 
 
+The scientific name of Mogra is Jasminum sambac; it belongs to family Oleaceae. Although native to India, it is commonly known as Arabian Jasmine. It is the double flowering types that are known as Motiya or Mogra in India. MOGRA Coin will be for public use
+
 The volatility of popular digital assets, such as Bitcoin (BTC), Ether (ETH), or WAVES, make them difficult to be used as a common currency or a financial instrument for low-risk savings. The mass adoption of cryptocurrency is hindered by these characteristics, which therefore prevent the developers of decentralized applications, product builders, financial institutions, traders, and retail merchants from integrating this technology into their workflow.
 In order to tackle the volatility problem, several fiat-based stablecoins like USDT, TUSD, GUSD, or USDC were created. The main issue with these cryptocurrencies is that they are backed by centralized entities that have to be relied upon in keeping sufficient fund reserves to back the stablecoin tokens released on the market, which is not always the case. In this paper, the above-mentioned difficulties are analyzed and possible solutions that underlie the concept of Mogra, an algorithmic stablecoin protocol, are described
