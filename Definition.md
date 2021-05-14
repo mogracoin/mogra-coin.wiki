@@ -16,3 +16,20 @@ scripted	There being a script: true for smart asset, false for regular token. Mo
 minSponsoredAssetFee	For sponsored asset only: an amount of asset that is equivalent to 0.001 WAVES More about sponsorship
 originTransactionId	ID of the transaction that issued the token: base58 encoded byte array
 scriptDetails	For smart asset only: asset script and its attributes
+
+Atomic unit
+The amount of token is displayed differently in UIs and in the JSON representation used by the Node REST API. In API requests and responses, amount values are integers indicated in atomic units to avoid precision issues in floating-point calculations.
+
+An atomic unit is the minimum fraction (“cent”) of a token, it is equal to 10–decimals.
+
+The amount of token in JSON is the real quantity multiplied by 10decimals.
+
+For USD-N in the example above:
+
+decimals = 6,
+
+atomic unit is 1/1,000,000 USD-N.
+
+"quantity": 999999999471258900 corresponds to 999,999,999,471.258900 USD-N in UIs,
+
+"minSponsoredAssetFee": 7420 corresponds to 0.007420 USD-N.
